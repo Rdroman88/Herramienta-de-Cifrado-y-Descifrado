@@ -1,0 +1,12 @@
+# Claves y archivos cifrados/descifrados: nunca al repositorio
+*.key
+*.cifrado
+*.descifrado
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
